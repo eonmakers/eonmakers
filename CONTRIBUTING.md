@@ -9,7 +9,8 @@ Thank you for helping to build EonMakers.org.
 1. Open an issue to describe the problem or idea, especially for a large change.
 2. Keep each pull request to one change. Explain what it does and how you checked it.
 3. List any third-party code you include, with its source and licence.
-4. Leave out passwords, keys and personal information.
+4. Don’t add asset files. If your code uses an existing EonMakers asset, link to its address on `https://assets.eonmakers.com`.
+5. Leave out passwords, keys and personal information.
 
 ## The licence you grant
 

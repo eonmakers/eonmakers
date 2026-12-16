@@ -9,6 +9,12 @@ EonMakers.org is the free community edition of EonMakers. Follow the timeline, s
 
 We’ll publish the source code of EonMakers.org in this repository when it’s ready. EonMakers.com is a separate edition and isn’t part of this repository.
 
+## Assets
+
+We don’t store images, videos, 3D models or other assets in this repository. The code links to them at `https://assets.eonmakers.com`.
+
+Our code licence doesn’t cover these assets. Each one keeps its own terms, so check its credits and licence before you copy or reuse it.
+
 ## Contributing
 
 **This repository is for code only.**
