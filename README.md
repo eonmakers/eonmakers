@@ -7,11 +7,15 @@ Decode civilization. Create the future.
 
 EonMakers.org is the free community edition of EonMakers. Follow the timeline, search the Knowledge Map, watch films, play games and try interactive labs, all without an account.
 
-We’ll publish the source code of EonMakers.org in this repository when it’s ready. To create your own learning experiences, see [EonMakers AI Agent](https://github.com/eonmakers/eonmakers-agent).
+We’ll publish the source code of EonMakers.org in this repository when it’s ready. EonMakers.com is a separate edition and isn’t part of this repository.
 
 ## Contributing
 
-Contributions are welcome. You keep ownership of what you contribute. By contributing, you grant Ntense AI Pty Ltd a **non-exclusive** licence to use, modify, distribute and commercialise it. Read the [contributing guide](CONTRIBUTING.md) before you start.
+**This repository is for code only.**
+
+Want to share your own work or assets on EonMakers.org, such as videos, games, labs, images or 3D models? Submit them through [EonMakers.com](https://eonmakers.com/) when submissions open. [EonMakers AI Agent](https://github.com/eonmakers/eonmakers-agent) will help you create them.
+
+Code contributions are welcome here. You keep ownership of the code you contribute. By contributing, you grant Ntense AI Pty Ltd a **non-exclusive** licence to use, modify, distribute and commercialise it. Read the [contributing guide](CONTRIBUTING.md) before you start.
 
 ## Licence
 

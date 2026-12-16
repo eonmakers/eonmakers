@@ -1,12 +1,14 @@
 # Contributing to EonMakers.org
 
-Thank you for helping to build EonMakers.
+Thank you for helping to build EonMakers.org.
 
-## Before you contribute
+**This repository accepts code only.** To contribute your own work or assets, see [Contribute your work or assets](#contribute-your-work-or-assets).
+
+## Before you contribute code
 
 1. Open an issue to describe the problem or idea, especially for a large change.
 2. Keep each pull request to one change. Explain what it does and how you checked it.
-3. List any third-party code, images, models or other material you include, with its source and licence.
+3. List any third-party code you include, with its source and licence.
 4. Leave out passwords, keys and personal information.
 
 ## The licence you grant
@@ -19,8 +21,8 @@ Only contribute work you have the right to license. If your employer or anyone e
 
 This is a summary. Section 5 of the [licence](LICENSE) contains the full terms.
 
-## Sharing a lesson, video, game or lab
+## Contribute your work or assets
 
-Please don’t submit finished learning works here. They will be submitted through [EonMakers.com](https://eonmakers.com/) and have their own creator terms.
+Please don’t add videos, games, labs, images, 3D models or other learning works to a pull request. When submissions open, you’ll submit them through [EonMakers.com](https://eonmakers.com/), under separate creator terms. Approved works you choose to share for free can then appear on EonMakers.org.
 
 Questions? Contact [support@ntense.ai](mailto:support@ntense.ai).
