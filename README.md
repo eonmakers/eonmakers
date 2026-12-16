@@ -9,6 +9,10 @@ EonMakers.org is the free community edition of EonMakers. Follow the timeline, s
 
 We’ll publish the source code of EonMakers.org in this repository when it’s ready. To create your own learning experiences, see [EonMakers AI Agent](https://github.com/eonmakers/eonmakers-agent).
 
+## Contributing
+
+Contributions are welcome. You keep ownership of what you contribute. By contributing, you grant Ntense AI Pty Ltd a **non-exclusive** licence to use, modify, distribute and commercialise it. Read the [contributing guide](CONTRIBUTING.md) before you start.
+
 ## Licence
 
 **Non-commercial use, research and evaluation only.**
